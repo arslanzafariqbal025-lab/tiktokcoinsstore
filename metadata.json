@@ -1,0 +1,8 @@
+{
+  "name": "TikTok Coins Store",
+  "description": "TikTok Coins TikTok Coins Store - Purchase TikTok coins with instant validation, secure card verification, and exportable transaction receipts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
